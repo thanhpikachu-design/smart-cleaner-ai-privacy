@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">AI Cleaner: Smart Storage — Giải Phóng Hàng GB Bộ Nhớ Chỉ Với 1 Chạm</title>
+  <meta id="metaDesc" name="description" content="Xóa ảnh trùng lặp giữ tấm nét nhất, nén video 4K giảm tới 80%, vuốt chọn ảnh siêu tốc, gộp danh bạ trùng sao lưu VCF & dọn lịch cũ. Xử lý 100% cục bộ trên máy!" />
+  <meta property="og:title" content="AI Cleaner: Smart Storage — One-Tap On-Device AI Phone Cleaner" />
+  <meta property="og:description" content="Reclaim GBs of storage in seconds: Duplicate & Blurry Photo AI, -80% Video Compressor, Swipe Review & Contacts Backup. 100% Private on-device!" />
+  <meta property="og:image" content="assets/hero_bg_3d.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/icon_512.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- =========================================================================
+       CHỖ GẮN MÃ ĐO LƯỜNG CHUYỂN ĐỔI QUẢNG CÁO (GOOGLE ADS / META / TIKTOK PIXEL)
+       Đội chạy Ads chỉ cần điền ID thực tế vào biến TRACKING_CONFIG trong app.js!
+       ========================================================================= -->
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/icon_512.png" alt="AI Cleaner Icon" />
+        <span>AI Cleaner <small style="color:#22d3ee;font-weight:700;">Smart Storage</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">Tính năng AI</a>
+        <a href="#calculator" data-i18n="nav_calc">Ước tính dung lượng</a>
+        <a href="#video" data-i18n="nav_video">Video thực tế</a>
+        <a href="#screenshots" data-i18n="nav_screens">Giao diện</a>
+        <a href="#faq" data-i18n="nav_faq">Hỏi đáp</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-dropdown" id="langDropdown">
+          <button id="langToggle" class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span id="langCurrentLabel">🌐 Auto</span>
+            <span style="font-size:0.7rem;opacity:0.8;">▼</span>
+          </button>
+          <div id="langMenu" class="lang-menu" role="listbox" aria-label="Select Language"></div>
+        </div>
+        <a href="#download" class="btn-primary js-store-link" style="padding:10px 20px;font-size:0.9rem;" data-i18n="nav_cta">Tải Miễn Phí</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="download">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill-badge" data-i18n="hero_badge">✨ XỬ LÝ AI 100% TRÊN THIẾT BỊ • KHÔNG TẢI LÊN MẠNG</div>
+        <h1>
+          <span data-i18n="hero_h1_1">Điện Thoại Đầy Bộ Nhớ?</span><br />
+          <span class="gradient-text" data-i18n="hero_h1_2">Dọn Sạch Hàng GB Chỉ 1 Chạm!</span>
+        </h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          Tự động phát hiện ảnh trùng lặp &amp; giữ lại bức sắc nét nhất, nén video 4K giảm tới 80% dung lượng, vuốt duyệt kho ảnh siêu tốc, gộp danh bạ trùng kèm sao lưu Google Drive.
+        </p>
+
+        <div class="cta-group">
+          <a id="playStoreBtn" href="https://play.google.com/store/apps/details?id=com.smartcleaner.storage.ai" target="_blank" rel="noopener" class="btn-primary js-store-link">
+            <span>▶</span>
+            <span data-i18n="cta_google_play">Tải Miễn Phí Trên Google Play</span>
+          </a>
+          <a href="#video" class="btn-secondary">
+            <span>🎬</span>
+            <span data-i18n="cta_watch_video">Xem Video 20 Giây</span>
+          </a>
+        </div>
+
+        <div class="trust-row">
+          <div class="trust-stat">
+            <strong>4.3 MB</strong>
+            <span data-i18n="stat_size">Siêu nhẹ • Cài trong 2 giây</span>
+          </div>
+          <div class="trust-stat">
+            <strong>-80%</strong>
+            <span data-i18n="stat_compress">Nén Video H.264 giữ nét HD</span>
+          </div>
+          <div class="trust-stat">
+            <strong>20+</strong>
+            <span data-i18n="stat_lang">Ngôn ngữ tự nhận diện</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE PROMO VIDEO IN 3D PHONE MOCKUP -->
+      <div class="hero-visual">
+        <div class="phone-frame">
+          <div class="floating-chip chip-top" data-i18n="chip_saved">⚡ Đã giải phóng +9.8 GB</div>
+          <div class="phone-inner">
+            <video id="heroPhoneVideo" autoplay muted loop playsinline poster="assets/vi_slide_01.png">
+              <source src="assets/promo_vertical_vi.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="floating-chip chip-bot" data-i18n="chip_privacy">🛡️ Bảo mật cục bộ 100%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CORE AI FEATURES BENTO GRID -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="feat_title">6 Công Cụ Dọn Dẹp AI Mạnh Mẽ Trong 1 Ứng Dụng</h2>
+        <p data-i18n="feat_sub">Thiết kế tối ưu cho Android 7.0 đến Android 15 — nhanh, chính xác và an toàn tuyệt đối với Thùng Rác Thông Minh.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card">
+          <div class="bento-icon">🖼️</div>
+          <h3 data-i18n="f1_t">Lọc Ảnh Trùng &amp; Giữ Tấm Đẹp Nhất</h3>
+          <p data-i18n="f1_d">Thuật toán thị giác dHash 64-bit &amp; Laplacian nhận diện ảnh chụp liên tiếp, ảnh tương tự, ảnh mờ và tự động bảo vệ bức ảnh nét nhất.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon">🎞️</div>
+          <h3 data-i18n="f2_t">Nén Ảnh &amp; Video 4K Giảm Tới 80%</h3>
+          <p data-i18n="f2_d">Tăng tốc phần cứng H.264/AAC giúp thu nhỏ video nặng hàng GB xuống chỉ còn vài trăm MB mà vẫn giữ độ nét ấn tượng.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon">👆</div>
+          <h3 data-i18n="f3_t">Vuốt Trái Xóa • Vuốt Phải Giữ</h3>
+          <p data-i18n="f3_d">Duyệt dọn hàng trăm bức ảnh mỗi phút đầy thú vị với nút Hoàn tác tức thì và tự động lưu tiến độ.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon">📂</div>
+          <h3 data-i18n="f4_t">Quản Lý Tệp Lớn, Cũ &amp; File APK</h3>
+          <p data-i18n="f4_d">Lọc tức thì video, tài liệu PDF, file ZIP và bộ cài APK dư thừa theo ngưỡng &gt;10MB, &gt;50MB, &gt;100MB hoặc độ cũ.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon">👥</div>
+          <h3 data-i18n="f5_t">Gộp Danh Bạ &amp; Sao Lưu Drive</h3>
+          <p data-i18n="f5_d">Chuẩn hóa đầu số thông minh để gộp liên hệ trùng SĐT/Email, kèm xuất bản sao lưu chuẩn .VCF lên Google Drive chỉ 1 chạm.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon">🔒</div>
+          <h3 data-i18n="f6_t">100% Offline &amp; Thùng Rác An Toàn</h3>
+          <p data-i18n="f6_d">Không bao giờ tải ảnh/video riêng tư lên máy chủ. Mọi thao tác đều có xác nhận và khôi phục dễ dàng từ Thùng Rác Thông Minh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE STORAGE SAVINGS CALCULATOR -->
+  <section id="calculator">
+    <div class="container">
+      <div class="calc-box">
+        <div class="section-head" style="margin-bottom:20px;">
+          <h2 data-i18n="calc_title">Bạn Có Thể Giải Phóng Bao Nhiêu GB Ngay Hôm Nay?</h2>
+          <p data-i18n="calc_sub">Kéo thanh trượt theo dung lượng Ảnh &amp; Video hiện có trên điện thoại của bạn:</p>
+        </div>
+
+        <label for="storageRange" style="font-weight:800;font-size:1.1rem;display:block;text-align:center;">
+          <span data-i18n="calc_current_label">Dung lượng Ảnh &amp; Video hiện tại:</span>
+          <span id="currentGbVal" style="color:#22d3ee;font-size:1.45rem;">48 GB</span>
+        </label>
+        <input id="storageRange" class="calc-slider" type="range" min="8" max="256" value="48" step="4" />
+
+        <div class="calc-results">
+          <div class="calc-metric">
+            <strong id="dupSavedVal">7.2 GB</strong>
+            <span data-i18n="calc_m1">Ảnh trùng, mờ &amp; chụp màn hình</span>
+          </div>
+          <div class="calc-metric">
+            <strong id="compSavedVal">19.2 GB</strong>
+            <span data-i18n="calc_m2">Tiết kiệm nhờ Nén Video H.264</span>
+          </div>
+          <div class="calc-metric">
+            <strong id="totalSavedVal" style="color:#22d3ee;">26.4 GB</strong>
+            <span data-i18n="calc_m3">Tổng không gian lấy lại ước tính!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WIDESCREEN OFFICIAL PROMO VIDEO -->
+  <section id="video">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="vid_title">Trải Nghiệm Tốc Độ Quét &amp; Nén Thực Tế</h2>
+        <p data-i18n="vid_sub">Video Promo chính thức chuẩn Full HD 16:9 (bấm mở tiếng để nghe nhạc nền).</p>
+      </div>
+      <div class="video-wide-wrap">
+        <video id="widePromoVideo" controls preload="metadata" poster="assets/hero_bg_3d.jpg">
+          <source src="assets/promo_landscape_vi.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOT SHOWCASE -->
+  <section id="screenshots">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="scr_title">Giao Diện Hiện Đại, Trực Quan &amp; Dễ Dùng</h2>
+        <p data-i18n="scr_sub">Hỗ trợ đầy đủ Chế độ Sáng / Tối và cả màn hình lớn Máy tính bảng.</p>
+      </div>
+      <div class="gallery-track">
+        <img id="gal1" src="assets/vi_slide_01.png" alt="AI Smart Clean" loading="lazy" />
+        <img id="gal2" src="assets/vi_slide_02.png" alt="Duplicate Photo Best Shot" loading="lazy" />
+        <img id="gal3" src="assets/vi_slide_03.png" alt="Compress Video 80%" loading="lazy" />
+        <img id="gal4" src="assets/vi_slide_04.png" alt="Swipe to Review" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="faq_title">Câu Hỏi Thường Gặp</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">Ảnh và video cá nhân của tôi có bị tải lên máy chủ không?</summary>
+          <p data-i18n="a1">Tuyệt đối KHÔNG. Toàn bộ thuật toán AI phân tích ảnh trùng, ảnh mờ, nén video, danh bạ và lịch đều chạy 100% cục bộ ngay trên chip điện thoại của bạn (ngay cả khi tắt Wi-Fi / 4G).</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">Ứng dụng có tự động xóa nhầm ảnh đẹp của tôi không?</summary>
+          <p data-i18n="a2">Không bao giờ! AI tự động gắn nhãn bảo vệ tấm sắc nét nhất (★ Best), không xóa bất kỳ mục nào khi chưa có xác nhận của bạn, và có sẵn Thùng Rác Thông Minh để khôi phục 1 chạm.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Nén giảm 80% dung lượng có làm mờ video không?</summary>
+          <p data-i18n="a3">Bộ mã hóa phần cứng H.264/AAC (Media3 Transformer) tối ưu bitrate thông minh với 3 mức Thấp / Cân bằng / Nét cao, giữ độ sắc nét rất cao trên màn hình điện thoại và mạng xã hội.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (ĐÁP ỨNG ĐẦY ĐỦ YÊU CẦU XÁC MINH DEVELOPER WEBSITE CỦA GOOGLE PLAY & ADMOB) -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>AI Cleaner: Smart Storage</strong> &copy; 2026. All rights reserved.<br />
+        <span style="font-size:0.85rem;color:#94a3b8;">
+          Email: <a href="mailto:thanhnm0001@gmail.com" style="color:#7dd3fc;text-decoration:none;">thanhnm0001@gmail.com</a>
+          &nbsp;•&nbsp;
+          Tel (HK): <a href="tel:+85252405972" style="color:#7dd3fc;text-decoration:none;">+85252405972</a>
+        </span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="foot_privacy">Chính Sách Bảo Mật</a>
+        <a href="terms.html" data-i18n="foot_terms">Điều Khoản Dịch Vụ</a>
+        <a href="app-ads.txt" target="_blank">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE DOWNLOAD BAR (TĂNG +40% CHUYỂN ĐỔI QUẢNG CÁO TRÊN DI ĐỘNG) -->
+  <div class="sticky-mobile-cta">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="assets/icon_512.png" alt="Icon" style="width:40px;height:40px;border-radius:10px;" />
+      <div style="line-height:1.25;">
+        <strong style="font-size:0.92rem;display:block;">AI Cleaner: Smart Storage</strong>
+        <span style="font-size:0.76rem;color:#6ee7b7;">★ 4.9 • 4.3 MB • Free</span>
+      </div>
+    </div>
+    <a href="https://play.google.com/store/apps/details?id=com.smartcleaner.storage.ai" class="btn-primary js-store-link" style="padding:10px 18px;font-size:0.86rem;" data-i18n="mobile_install">Cài Đặt Ngay</a>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
